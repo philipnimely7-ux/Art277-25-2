@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Welcome To My web- About Me</title>
+</head>
+<header style=
+<body style="margin:0; font-family:Arial, sans-serif;"> 
+  <h1 style="margin:0;">Philip Nimely</h1>
+  <nav>
+    <a href="index.html" style="color:#d71c1c; margin:0 10px; text-decoration:none;">Home</a>
+    <a href="about.html" style="color:#e81919; margin:0 10px; text-decoration:none;">About Me</a>
+    <a href="services.html" style="color:#fff; margin:0 10px; text-decoration:none;">My Favorites</a>
+    <a href="portfolio.html" style="color:#fff; margin:0 10px; text-decoration:none;">Portfolio</a>
+    <a href="contact.html" style="color:#fff; margin:0 10px; text-decoration:none;">Contact</a>
+  </nav>
+</header>
+
+<!-- About Me Content -->
+<section style="display:flex; padding:40px 20px; align-items:center;">
+  <img src="https://via.placeholder.com/300" alt="My Photo" style="width:300px; height:auto; border-radius:10px; margin-right:20px;">
+  <div>
+    <h2>About Me</h2>
+    <p>Hello! I'm Philip Nimely. I am passionate about web development, learning new skills, and creating innovative projects. I have a background in computer science and love exploring new technologies.</p>
+    <h3>Skills & Education</h3>
+    <ul>
+      <li>HTML, CSS, JavaScript</li>
+      <li>Bachelor's Degree in Computer Science</li>
+      <li>Hobbies: Reading, Traveling, Coding</li>
+    </ul>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer style="background-color:#333; color:#fff; text-align:center; padding:20px;">
+  <p>&copy; 2024 Philip Nimely. All rights reserved.</p>
+</footer>
+
+</body>
+</html>s
